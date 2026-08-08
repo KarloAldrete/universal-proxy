@@ -1,0 +1,17 @@
+[package]
+name = "universal-proxy"
+version = "3.0.0"
+edition = "2021"
+
+[dependencies]
+pinocchio = { version = "0.10", default-features = false, features = ["cpi"] }
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+overflow-checks = false

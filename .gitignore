@@ -1,0 +1,7 @@
+# build output
+/target
+
+# NUNCA commitear keypairs (controlan el programa on-chain)
+*keypair*.json
+*-keypair.json
+id.json
